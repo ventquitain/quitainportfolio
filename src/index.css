@@ -1,0 +1,188 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/*Navbar*/
+.navbar {
+  @apply bg-slate-800 shadow-lg flex items-center justify-around py-3 px-0 fixed top-0 left-0 w-full;
+}
+
+.navbar-logo {
+  @apply font-semibold text-lg flex items-center gap-3 text-blue-400;
+}
+
+.navbar-title {
+  @apply font-semibold text-2xl;
+}
+
+.navbar-links {
+  @apply flex items-center gap-5;
+}
+
+.nav-link {
+  @apply py-1 px-3 text-lg font-light text-white rounded-2xl hover:text-sky-300 hover:bg-slate-700 transition duration-300;
+}
+
+/*Page*/
+.page-container {
+  @apply min-h-screen bg-slate-900 w-full flex items-center justify-center pt-24;
+}
+
+.page-content {
+  @apply flex flex-col items-start max-w-3xl gap-5 text-white;
+}
+
+.page-title {
+  @apply text-6xl font-bold text-white text-center mt-20;
+}
+
+/*Home Page*/
+.intro {
+  @apply min-h-screen bg-slate-900 w-full flex items-center justify-center pt-24;
+}
+
+.home { /*Pang mobile responsive*/
+  @apply max-w-5xl w-full flex flex-col md:flex-row items-center justify-between gap-10;
+}
+
+.text {
+  @apply flex-1 flex flex-col gap-5;
+}
+
+.name {
+   @apply text-4xl font-bold text-white;
+}
+
+.title {
+  @apply text-xl text-slate-300;
+}
+
+.description {
+  @apply text-slate-400 leading-relaxed;
+}
+
+.image {
+  @apply flex-1 flex justify-center;
+}
+
+.profilepic {
+  @apply w-64 h-64 object-cover rounded-full shadow-lg border-4 border-slate-300;
+}
+
+/*About Page*/
+.about {
+  @apply min-h-screen bg-slate-900 flex items-center justify-center pt-24;
+}
+
+.about-container {
+  @apply max-w-6xl w-full px-6;
+}
+
+.abouttitle {
+  @apply text-5xl md:text-6xl font-bold text-white text-center mb-10;
+}
+
+.contents {
+  @apply flex flex-col md:flex-row gap-10 items-center;
+}
+
+.aboutme {
+  @apply flex-1 flex flex-col gap-5 text-slate-300 leading-relaxed;
+}
+
+.blocks {
+  @apply flex-1 grid grid-cols-1 sm:grid-cols-2 gap-5;
+}
+
+.block1 {
+  @apply bg-slate-800 p-5 rounded-xl shadow-md transition duration-300 hover:scale-105;
+}
+
+.block1 h3 {
+  @apply text-lg font-semibold text-blue-400 mb-2;
+}
+
+.block1 p {
+  @apply text-sm text-slate-400;
+}
+
+.skill {
+  @apply bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-medium shadow-sm;
+  @apply hover:bg-blue-400 transition-colors;
+}
+
+/* Project Page */
+.projecttitle {
+  @apply text-5xl md:text-6xl font-bold text-white text-center mb-10;
+}
+
+.grid {
+  @apply w-full max-w-6xl mx-auto flex flex-col md:flex-row gap-6 justify-center mt-10;
+}
+
+.projectcard {
+    @apply bg-slate-800 rounded-xl shadow-lg overflow-hidden transition-transform duration-300 cursor-pointer flex flex-col;
+  width: 20rem;
+}
+
+.projectcard:hover {
+  @apply scale-105;
+}
+
+.projectcard img {
+  @apply w-full h-48 object-cover transition-transform duration-300;
+}
+
+.projectcard:hover img {
+  @apply scale-110;
+}
+
+.projectinfo {
+  @apply flex flex-col items-center justify-center text-center gap-2 p-4 text-white;
+}
+
+.projectinfo h3 {
+  @apply text-xl font-semibold mb-2;
+}
+
+.projectinfo p {
+  @apply text-slate-300 text-sm;
+}
+
+/*Contact Page*/
+.contact {
+  @apply min-h-screen bg-slate-900 flex items-center justify-center pt-24;
+}
+
+.contact-container {
+  @apply max-w-4xl w-full px-6 flex flex-col items-center gap-8 text-center;
+}
+
+.contacttitle {
+  @apply text-5xl md:text-6xl font-bold text-white mb-4;
+}
+
+.contacttext {
+  @apply text-slate-300 text-lg md:text-xl leading-relaxed;
+}
+
+.icon {
+  @apply flex gap-6 mt-4;
+}
+
+.icons {
+  @apply text-2xl text-white p-3 rounded-full bg-slate-800 hover:bg-blue-500 hover:text-white transition-transform transform hover:scale-110;
+}
+
+.email {
+  @apply mt-6 text-slate-400;
+}
+
+.email a {
+  @apply text-blue-400 hover:underline;
+}
